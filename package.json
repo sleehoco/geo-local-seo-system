@@ -1,0 +1,18 @@
+{
+  "name": "geo-local-seo-api",
+  "version": "2.0.0",
+  "description": "Unified GEO + Local SEO System API",
+  "scripts": {
+    "deploy": "vercel",
+    "deploy:prod": "vercel --prod"
+  },
+  "keywords": [
+    "geo",
+    "local-seo",
+    "ai-optimization",
+    "vercel"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
